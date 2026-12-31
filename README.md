@@ -56,6 +56,14 @@
 
 * [![Python][Python-shield]][Python-url]
 
+### Project Structure
+
+```text
+Spartan-100s--DSA/
+├── 01-two-sum.py                 # DSA problem solutions
+└── .github/assets/               # README collaborator cards and icons
+```
+
 <p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Getting Started
